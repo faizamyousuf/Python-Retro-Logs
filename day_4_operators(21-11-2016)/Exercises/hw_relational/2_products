@@ -1,0 +1,4 @@
+products1=int(input("Enter the first product price: "))
+products2=int(input("Enter the second product price: "))
+price=products1>products2
+print("product 1 is more expensive than product 2:",price)

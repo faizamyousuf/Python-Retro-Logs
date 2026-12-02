@@ -1,0 +1,8 @@
+#w a p display all numbers that is / by 3 and 2 from 20 to 50
+
+i=20
+while(i<=50):
+
+    if i%3==0 and i%2==0:
+        print(i)
+    i=i+1

@@ -1,0 +1,2 @@
+otp=2233
+print("YOUR OTP FOR SPOTIFY LOGIN IS",otp)
